@@ -1,23 +1,42 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="dark">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#030306" />
+    <meta name="theme-color" content="#000000" />
     <meta
       name="description"
-      content="Portfólio de Wallas — graphic design, 3D art, direção de arte, identidade visual e experiências digitais."
+      content="Portfólio de Wallas Sampaio — desenvolvedor criativo. Código, interfaces e direção de arte. Cruz das Almas, BA."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Wallas — Graphic Design & 3D Art" />
+    <meta property="og:title" content="Wallas — Desenvolvedor Criativo" />
     <meta
       property="og:description"
-      content="Graphic design, 3D art, direção de arte, identidade visual e experiências digitais."
+      content="Código, interfaces e direção de arte — do baixo nível ao visual."
     />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Wallas — Graphic Design & 3D Art" />
-    <title>Wallas — Graphic Design &amp; 3D Art</title>
+    <meta name="twitter:title" content="Wallas — Desenvolvedor Criativo" />
+    <title>Wallas — Desenvolvedor Criativo</title>
+    <script>
+      // Aplica o tema salvo antes do primeiro paint (padrão: escuro).
+      try {
+        if (localStorage.getItem('wallas-theme') === 'light') {
+          document.documentElement.classList.remove('dark')
+          document.documentElement.style.colorScheme = 'light'
+        } else {
+          document.documentElement.style.colorScheme = 'dark'
+        }
+      } catch (error) {
+        document.documentElement.style.colorScheme = 'dark'
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=IBM+Plex+Mono:wght@500;600&family=Inter:opsz,wght@14..32,100..700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <div id="root"></div>

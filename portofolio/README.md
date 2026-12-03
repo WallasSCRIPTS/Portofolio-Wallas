@@ -1,16 +1,34 @@
-# React + Vite
+# Portfólio — aplicação
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicação **React 19 + Vite 8** do portfólio de Wallas Sampaio. A prévia visual,
+os destaques e a visão geral do projeto estão no [README da raiz](../README.md).
 
-Currently, two official plugins are available:
+## Rodando localmente
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Requisitos: **Node.js 20.19+** ou **22.12+**.
 
-## React Compiler
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Comando | O que faz |
+| --- | --- |
+| `npm run dev` | Servidor de desenvolvimento em `http://localhost:5173` |
+| `npm run build` | Build de produção em `dist/` |
+| `npm run preview` | Serve o build localmente |
+| `npm run lint` | Roda o Oxlint |
 
-## Expanding the Oxlint configuration
+## Organização
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `src/components/` — seções e componentes de interface (Hero, Nav, Projects,
+  Stack, Contact, Feedback, Footer).
+- `src/components/ASCIIText.jsx` e `src/components/GradientASCII.jsx` —
+  componentes WebGL do hero, adaptados do [React Bits](https://reactbits.dev/).
+- `src/i18n/` — dicionários e provider de idioma (PT, EN, ES e CU).
+- `src/data/` — repositórios, contatos e panorama de linguagens do GitHub.
+- `src/index.css` — design system, temas claro/escuro e layout.
+- `src/hooks/` — tema e revelações no scroll.
+
+O build é totalmente estático e não depende de backend. Tema, idioma e respostas
+do feedback ficam no `localStorage` do navegador.
